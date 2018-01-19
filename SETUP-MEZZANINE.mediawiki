@@ -1,0 +1,21 @@
+create a virtual environment for techvill
+```
+virtualenv -p python3 tech-vill
+```
+
+git clone mezzanine from github master branch
+```
+git clone https://github.com/stephenmcd/mezzanine.git
+```
+
+source activate virtualenv
+```
+source work_place/vitualenv/tech-vill/bin/activate
+```
+install mezzanine for this virtual environment
+* navigate to mezzanine directory
+```
+python setup.py install
+```
+this command install all mezzanine and django requirements
+
