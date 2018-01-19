@@ -1,0 +1,27 @@
+log into postgresql
+```
+psql -U postgres
+```
+
+create a role
+```
+CREATE ROLE techvill LOGIN PASSWORD 'techvill';
+```
+
+create database for that role
+```
+create database techvill owner techvill;
+```
+exit from postgres
+```
+\q
+```
+migrate database
+```
+python manage.py migrate
+```
+run django development server 
+```
+python managa.py runserver 0:8000
+```
+
