@@ -1,0 +1,53 @@
+activate source 
+```
+source virtualenv/tech-vill/bin/activate
+```
+
+navigate to your project folder
+
+install rest framework using pip
+```
+pip install djangorestframework
+```
+create a new app maligai
+```
+python manage.py startapp maligai
+```
+create urls.py in maligai
+```
+from maligai import views
+from django.conf.urls import url
+
+
+urlpatterns = [
+    url(r'^serve/test/$', views.test),
+]
+```
+
+add line into /tech-vill/urls.py
+```
+    ...
+    url("^admin/", include(admin.site.urls)),
+    url("^maligai/", include('maligai.urls')),
+    ...
+```
+
+add maligai/views.py
+```
+from maligai import views
+from django.conf.urls import url
+
+
+urlpatterns = [
+    url(r'^serve/test/$', views.test),
+]
+```
+
+then run django development server 
+```
+python manage.py runserver 0:8000
+```
+
+type that url in your browser
+http://localhost:8000/maligai/serve/test/
+then see the output
